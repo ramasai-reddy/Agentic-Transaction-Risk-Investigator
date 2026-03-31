@@ -1,0 +1,69 @@
+transaction_id,customer_id,amount,time,merchant,category,location
+TXN_1,CUST_101,121,64259,Shell,Fuel,Tampa
+TXN_2,CUST_101,113,59793,Cafe,Food,Tampa
+TXN_3,CUST_101,29,27232,Cafe,Food,Tampa
+TXN_4,CUST_101,43,57713,Walmart,Grocery,Tampa
+TXN_5,CUST_101,77,62928,Cafe,Food,Tampa
+TXN_6,CUST_101,169,47596,Target,Grocery,Tampa
+TXN_7,CUST_101,162,30327,Walmart,Grocery,Tampa
+TXN_8,CUST_101,50,59015,Target,Grocery,Tampa
+TXN_9,CUST_101,46,59715,Cafe,Food,Tampa
+TXN_10,CUST_101,44,57496,Publix,Grocery,Tampa
+TXN_11,CUST_101,178,35097,Cafe,Food,Tampa
+TXN_12,CUST_101,100,52113,Starbucks,Food,Tampa
+TXN_13,CUST_102,106,37880,Starbucks,Food,Miami
+TXN_14,CUST_102,50,59245,CVS,Health,Miami
+TXN_15,CUST_102,216,51014,Starbucks,Food,Miami
+TXN_16,CUST_102,161,49002,Amazon,Shopping,Miami
+TXN_17,CUST_102,155,49236,Cafe,Food,Miami
+TXN_18,CUST_102,172,59153,CVS,Health,Miami
+TXN_19,CUST_102,207,44549,Starbucks,Food,Miami
+TXN_20,CUST_102,47,27733,Walgreens,Health,Orlando
+TXN_21,CUST_102,46,25576,Pharmacy,Health,Miami
+TXN_22,CUST_102,177,66245,Chipotle,Food,Miami
+TXN_23,CUST_102,128,65420,Chipotle,Food,Miami
+TXN_24,CUST_102,73,61637,Starbucks,Food,Miami
+TXN_25,CUST_103,227,30076,AirlineX,Travel,New York
+TXN_26,CUST_103,334,26880,Target,Shopping,New York
+TXN_27,CUST_103,222,30573,BestBuy,Shopping,New York
+TXN_28,CUST_103,292,45112,DesignerHub,Luxury,New York
+TXN_29,CUST_103,157,27038,Amazon,Shopping,New York
+TXN_30,CUST_103,199,22390,HotelStay,Travel,New York
+TXN_31,CUST_103,214,40076,LuxuryStore,Luxury,New York
+TXN_32,CUST_103,269,61564,BestBuy,Shopping,New York
+TXN_33,CUST_103,343,62074,HotelStay,Travel,New York
+TXN_34,CUST_103,313,72716,LuxuryStore,Luxury,Atlanta
+TXN_35,CUST_103,283,47747,DesignerHub,Luxury,New York
+TXN_36,CUST_103,285,25679,BestBuy,Shopping,New York
+TXN_37,CUST_104,66,28804,Publix,Grocery,Orlando
+TXN_38,CUST_104,25,58744,Walmart,Grocery,Orlando
+TXN_39,CUST_104,31,26208,Publix,Grocery,Jacksonville
+TXN_40,CUST_104,89,44366,Shell,Fuel,Orlando
+TXN_41,CUST_104,54,53586,Shell,Fuel,Orlando
+TXN_42,CUST_104,104,27228,Chevron,Fuel,Orlando
+TXN_43,CUST_104,92,52966,Target,Retail,Orlando
+TXN_44,CUST_104,30,35048,Target,Grocery,Jacksonville
+TXN_45,CUST_104,31,71285,Shell,Fuel,Orlando
+TXN_46,CUST_104,91,55573,Costco,Retail,Orlando
+TXN_47,CUST_104,82,56503,Publix,Grocery,Orlando
+TXN_48,CUST_104,82,61788,Target,Retail,Orlando
+TXN_49,CUST_105,119,47859,Cafe,Food,Tampa
+TXN_50,CUST_105,81,53894,Cafe,Food,Tampa
+TXN_51,CUST_105,116,39911,Cafe,Food,Tampa
+TXN_52,CUST_105,92,44162,Chipotle,Food,Tampa
+TXN_53,CUST_105,137,45496,Target,Shopping,Tampa
+TXN_54,CUST_105,75,34491,Cafe,Food,Tampa
+TXN_55,CUST_105,130,61594,RetailMart,Retail,Tampa
+TXN_56,CUST_105,59,74005,RetailMart,Retail,Tampa
+TXN_57,CUST_105,131,47063,Amazon,Shopping,Tampa
+TXN_58,CUST_105,128,33299,Starbucks,Food,Tampa
+TXN_59,CUST_105,26,74082,Target,Shopping,Atlanta
+TXN_60,CUST_105,66,70316,Target,Retail,Atlanta
+TXN_61,CUST_101,5000,7200,Unknown,Luxury,Miami
+TXN_62,CUST_102,7000,3600,Unknown,Luxury,New York
+TXN_63,CUST_103,2500,10800,Unknown,Health,Atlanta
+TXN_64,CUST_104,3000,1200,Unknown,Travel,Miami
+TXN_65,CUST_105,5200,14400,Unknown,Luxury,Jacksonville
+TXN_66,CUST_101,1600,82800,Amazon,Shopping,Tampa
+TXN_67,CUST_104,1800,81000,RetailMart,Retail,Orlando
+TXN_68,CUST_102,900,36000,BestBuy,Shopping,Atlanta

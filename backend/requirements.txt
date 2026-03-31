@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+sqlalchemy
+pydantic
+python-multipart
+langchain
+langgraph
+ollama
+joblib
+pytest
+gradio
+requests

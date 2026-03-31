@@ -1,0 +1,16 @@
+transaction_id,amount,time,merchant,category
+TXN_1,120,10000,Amazon,Shopping
+TXN_2,5000,20000,Unknown,Unknown
+TXN_3,75,30000,Walmart,Grocery
+TXN_4,200,40000,Target,Shopping
+TXN_5,1500,50000,LuxuryStore,Luxury
+TXN_6,300,60000,GasStation,Fuel
+TXN_7,999,70000,Cafe,Food
+TXN_8,2500,80000,Electronics,Electronics
+TXN_9,60,90000,Grocery,Grocery
+TXN_10,80,100000,Pharmacy,Health
+TXN_11,1200,110000,Travel,Travel
+TXN_12,450,120000,Retail,Retail
+TXN_13,7000,130000,Unknown,Unknown
+TXN_14,110,140000,Cafe,Food
+TXN_15,2200,150000,LuxuryStore,Luxury
