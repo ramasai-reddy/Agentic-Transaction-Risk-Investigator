@@ -66,8 +66,6 @@ Dashboard Analytics and Case Review
 8. Save transactions, cases, and runs to SQLite
 9. Review cases and analytics in Gradio dashboard
 
-##Setup Instructions
-
 ## Setup
 
 ```bash
@@ -88,8 +86,8 @@ pytest
 
 ### Sample datasets
 ```markdown
-## Sample datasets
 Use the CSV files in `data/samples/` to test the pipeline.
+```
 
 ## Future Improvements
 
